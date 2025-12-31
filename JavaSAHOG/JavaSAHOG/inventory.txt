@@ -1,0 +1,13 @@
+Egg,100
+Flour,5
+Milk,5
+Salt,0
+Butter,1/2
+Sugar,1
+Potato,1
+Oil,4 
+Bacon,1
+Bread,0
+Orange,1
+Apple,1
+Tortilla,1
